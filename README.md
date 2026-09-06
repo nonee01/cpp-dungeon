@@ -31,5 +31,18 @@ No dependencies beyond a C++ compiler and a terminal.
 | 5 | Chaînes C | 11 | Récursivité |
 | 6 | Chaînes C++ | 0 | Quitter |
 
+## Une partie
+
+![Salle 1](docs/salle-1.png)
+
+Chaque salle montre d'abord des exemples travaillés, puis pose des questions
+dessus. Une bonne réponse rapporte des points de connaissance, une mauvaise
+coûte de la santé et la bonne réponse est donnée plutôt que retenue.
+
+![Salle 11](docs/salle-11.png)
+
+La dernière salle porte sur la récursivité, et la question qui compte y est la
+condition d'arrêt.
+
 Input is validated: a non-numeric choice is rejected and re-asked rather than
 silently skipped, and the buffer is cleared so one bad entry does not cascade.
