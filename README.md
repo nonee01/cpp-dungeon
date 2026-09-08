@@ -33,6 +33,11 @@ No dependencies beyond a C++ compiler and a terminal.
 
 ## Une partie
 
+![Une partie, du début à la récursivité](docs/playthrough.gif)
+
+Une partie complète : l'entrée dans le donjon, les questions d'une salle, les
+points gagnés et la santé perdue, jusqu'à la dernière salle.
+
 ![Salle 1](docs/salle-1.png)
 
 Chaque salle montre d'abord des exemples travaillés, puis pose des questions
