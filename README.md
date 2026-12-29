@@ -9,7 +9,7 @@ Each room shows worked examples, then asks multiple-choice questions about
 them. Right answers earn knowledge points and levels; wrong ones cost health,
 and the correct answer is given rather than withheld.
 
-![Donjon C++](docs/screenshot.png)
+![Room 1, played through](docs/plate.gif)
 
 ## Build and play
 
